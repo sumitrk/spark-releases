@@ -3,6 +3,15 @@
     <channel>
         <title>Spark</title>
         <item>
+            <title>1.1.5</title>
+            <pubDate>Fri, 01 Jan 2027 14:00:29 +0530</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/sumitrk/spark-releases/releases/download/native-v1.1.5/Spark-1.1.5.dmg" length="27569577" type="application/octet-stream" sparkle:edSignature="vt+XA3te/CQw8ZFm1LwLXrLPzXaCDJ8YP2+rwslFMf+Fk1GIj1f/b0nnGYpCAl01EEby0TFeLk25F91HMHYVAg=="/>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Mon, 21 Dec 2026 09:51:24 +0530</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/sumitrk/spark-releases/releases/download/native-v1.1.3/Spark-1.1.3.dmg" length="27442030" type="application/octet-stream" sparkle:edSignature="cUsBALsCr0ADP5XXXATkGUzHgWlUaHazsF+MALAUa+a3aq07HWE/WsITAuSqXz33g4rYQnhfnXZ2K1Vl5WjKDg=="/>
-        </item>
-        <item>
-            <title>1.1.2</title>
-            <pubDate>Fri, 11 Dec 2026 00:00:53 +0530</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/sumitrk/spark-releases/releases/download/native-v1.1.2/Spark-1.1.2.dmg" length="27151498" type="application/octet-stream" sparkle:edSignature="sbK0Mjf5tqUDNDPX5C5GFBxKcjt8y685s3MKkx7vYofA4HALGMJ1c2F9K7Qd+ELJ7whcKaH6cr3npH7MXNQrBQ=="/>
         </item>
     </channel>
 </rss>
